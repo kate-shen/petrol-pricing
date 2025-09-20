@@ -1,0 +1,6 @@
+{
+    "terminal.integrated.gpuAcceleration": "off",
+    "python.analysis.extraPaths": [
+        "./app/dependencies/pgeocode-0.5.0"
+    ]
+}

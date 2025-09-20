@@ -1,0 +1,18 @@
+Done: 
+- price history trendline (caveats: 14d only, fills in data with later data where not available)
+- host local copy of openrouteservice on docker
+- use an open source road distance and time API (ORS) to give more accurate figures and give timings
+  - falls back to crow flies penalty
+- update requirements using uv
+- added pgeocode (modified) as a local dependency (installed with pip editable)
+- dockerising
+  - requirements.txt points to local pgeocode
+  - PGEOCODE_DATA_DIR set (hopefully)
+  - build process copies cached GB.txt to pgeocode_cache (hopefully)
+  - drafted cronjob to run import_petrol daily at 4am (hopefully)
+  - write up docker compose setup, centralise a set of required files
+- server hosting and troubleshooting
+
+
+Abandoned: 
+- div formatting of map popups :// (damn it folium)

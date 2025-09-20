@@ -1,0 +1,7 @@
+# Test
+# * * * * * (echo "minute mark cron test") >> /var/log/cron.log 2>&1
+
+# Daily import
+0 4 * * * (cd /app && /usr/local/bin/python ./import_petrol.py) >> /var/log/cron.log 2>&1
+
+# End crontab
